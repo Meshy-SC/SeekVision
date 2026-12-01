@@ -2,7 +2,8 @@
 
 - **App:** SeekVision (on the Meta Horizon Store)
 - **Publisher:** Meshy (Ahmed Dalhi)
-- **Last updated:** November 29, 2026
+- **Last updated:** December 1, 2026
+- **Owner of this policy:** Meshy, the developer and publisher of SeekVision on the Meta Horizon Store. Meshy publishes this policy on its own GitHub organization ([github.com/Meshy-SC](https://github.com/Meshy-SC)), together with the support page for the app.
 
 ---
 
