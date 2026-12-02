@@ -17,9 +17,14 @@ Contact: **davinci.dalhi@gmail.com** — we answer within 48 hours.
 
 ## Apple Vision Pro
 
-- The main window lists the homes. A level opens in its own volume: the room stands in your space, with the find list, the clock, Hint and **Step inside** underneath it.
+- The main window lists the homes. A level opens in its own volume: the room stands in your space, with one bar underneath it holding the things to find, the clock, and the **Levels**, **Hint** and **Step inside** buttons. The main window steps aside while the room is open.
 - Look at a thing and pinch to find it. Pinch and drag across the room to turn it.
-- **Step inside** makes the room life-size around you; **Step out** puts it back in its volume.
+- **Step inside** makes the room life-size around you. The things to find, the clock, **Levels**, **Hint** and **Step out** stay in front of you as you walk around, and when a level ends you can go on to the next one without leaving. **Step out** puts the room back in its volume.
+- **Levels** closes the room and brings back the main window.
+
+## How to play
+
+The **?** button on the main menu explains the goal and the gestures and buttons of the device you're playing on.
 
 ## Homes, rooms and levels
 
