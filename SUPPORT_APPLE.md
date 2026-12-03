@@ -7,7 +7,6 @@ Contact: **davinci.dalhi@gmail.com** — we answer within 48 hours.
 
 - **The goal:** find the 10 things on the list before the clock runs out. The list shows four at a time; each find brings the next one onto the list.
 - **Find a thing:** tap it in the room (click on a Mac; look at it and pinch on Apple Vision Pro).
-- **Doors and drawers:** tap a cupboard door or a drawer to open or close it. Some things hide inside.
 - **A wrong tap costs 5 seconds.** Tapping something that is on the list later costs nothing.
 - **Look around (iPhone, iPad, Mac):** drag to turn the room, pinch to zoom in or out, twist with two fingers to rotate. The turn buttons turn it in steps and the scope button resets the view.
 - **Hints:** every level has 1 free hint. A hint makes a thing on the list bounce and sparkle, and the view glides to it. More hints come from your hint balance (you start with 5), sold in packs of 5, 25, 50 and 125. They never expire.
