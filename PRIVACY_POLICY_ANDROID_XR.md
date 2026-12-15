@@ -1,8 +1,8 @@
-# SeekVision Privacy Policy — Android XR
+# SeekVision Privacy Policy — Android phones, tablets and Android XR
 
-- **App:** SeekVision (on Google Play, for Android XR devices)
+- **App:** SeekVision (on Google Play, for Android phones and tablets and for Android XR devices)
 - **Publisher:** Meshy (Ahmed Dalhi)
-- **Last updated:** November 29, 2026
+- **Last updated:** December 15, 2026
 
 ---
 
@@ -22,7 +22,7 @@ SeekVision ("the app") is a hidden-object game published on Google Play by **Mes
 
 Contact: **davinci.dalhi@gmail.com**
 
-This policy covers SeekVision on Android XR devices (such as Samsung Galaxy XR), installed from Google Play. SeekVision for Meta Quest has its own policy.
+This policy covers SeekVision from Google Play: on Android phones and tablets, and on Android XR devices (such as Samsung Galaxy XR). The versions for Meta Quest and for Apple devices have their own policies.
 
 ---
 
@@ -44,13 +44,17 @@ What happens:
 
 The app talks to Google Play through the Google Play Billing library, which is Google's code inside the app. Google handles purchases, and anything that library reports to Google, under [Google's Privacy Policy](https://policies.google.com/privacy).
 
-### 2.2 Your head position (optional)
+### 2.2 Android XR headsets: your head position (optional)
 
-SeekVision shows a room in front of you like a dollhouse. If you allow it (Android XR asks the first time you open a room; you can refuse and still play), the app reads **where your head is and where it looks** from Android XR, so that each room opens in front of you, a hint brings the hinted thing close to your eyes and the cards turn to face you. It is used on the spot, on your device, and is never saved or sent. Refused, the game uses where you stood when the app started.
+On a phone or tablet the room is drawn on the screen, and the app never uses or asks for the position of your head.
 
-### 2.3 Hands, controllers and keyboards
+On an Android XR headset, SeekVision shows a room in front of you like a dollhouse. If you allow it (Android XR asks the first time you open a room; you can refuse and still play), the app reads **where your head is and where it looks** from Android XR, so that each room opens in front of you, a hint brings the hinted thing close to your eyes and the cards turn to face you. It is used on the spot, on your device, and is never saved or sent. Refused, the game uses where you stood when the app started.
 
-Android XR tells the app where you point and pinch (with your hand or a controller) on the room and on its panels, and which keys you press, so that you can find things, open doors and drawers and press buttons. This is used on the spot and is never saved or sent. The app does not read where your eyes look, your hands' shape, your room or any camera image: Android XR keeps those to itself, and the view of your real room (passthrough) is composed by Android XR.
+### 2.3 Touch, hands, controllers and keyboards
+
+On a phone or tablet, Android tells the app where you touch the screen and which keys you press, so that you can find things, open doors and drawers, turn and zoom the room and press buttons. This is used on the spot and is never saved or sent.
+
+On a headset, Android XR tells the app where you point and pinch (with your hand or a controller) on the room and on its panels, and which keys you press, so that you can find things, open doors and drawers and press buttons. This is used on the spot and is never saved or sent. The app does not read where your eyes look, your hands' shape, your room or any camera image: Android XR keeps those to itself, and the view of your real room (passthrough) is composed by Android XR.
 
 ### 2.4 Emails you send us
 
@@ -93,7 +97,7 @@ The app contains no analytics or crash-reporting code. If the app crashes and yo
 | Data | How long it is kept |
 |---|---|
 | Your purchases | On your Google account, kept by Google under Google's Privacy Policy. |
-| Your head position, where you point and press | Not kept: used on the spot. |
+| Where you touch, point and press, and your head position (headsets) | Not kept: used on the spot. |
 | Data on your device (section 3) | Until you clear the app's storage or uninstall the app. |
 | Emails you send us | While we handle your request (section 2.4). |
 
@@ -147,7 +151,7 @@ The game itself plays offline and opens no network connection of its own. The ap
 
 ## 10. System Permissions
 
-- **Head tracking (`HEAD_TRACKING`):** optional, asked the first time you open a room (section 2.2).
+- **Head tracking (`HEAD_TRACKING`):** Android XR headsets only, optional, asked the first time you open a room (section 2.2). Phones and tablets don't have this permission, and the app asks for nothing there.
 - **Google Play billing (`com.android.vending.BILLING`), Internet (`INTERNET`), network state (`ACCESS_NETWORK_STATE`) and keeping the device awake (`WAKE_LOCK`):** added by the Google Play Billing library and Android's own libraries, used only for purchases with Google Play.
 
 SeekVision does not request access to the camera, microphone, location, contacts, files outside its own storage, or any advertising identifier.
@@ -156,7 +160,7 @@ SeekVision does not request access to the camera, microphone, location, contacts
 
 ## 11. Third Parties, Advertising and Sharing
 
-SeekVision contains **no advertising, no analytics and no tracking code**. We do not sell, rent, share or transfer your data to anyone. The only other party involved is Google, which runs Android XR, Google Play and Google Play Billing, described in section 2.
+SeekVision contains **no advertising, no analytics and no tracking code**. We do not sell, rent, share or transfer your data to anyone. The only other party involved is Google, which runs Android, Google Play and Google Play Billing, described in section 2.
 
 ---
 
