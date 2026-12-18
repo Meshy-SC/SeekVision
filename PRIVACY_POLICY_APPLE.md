@@ -2,15 +2,15 @@
 
 - **App:** SeekVision (on the App Store)
 - **Publisher:** Meshy (Ahmed Dalhi)
-- **Last updated:** November 29, 2026
+- **Last updated:** December 18, 2026
 
 ---
 
 ## Summary
 
-**SeekVision does not collect any data.** The developer receives nothing about you: no name, no email address, no identifier, no usage statistics, no location. There is no account, no sign-in, no advertising, no analytics and no tracking.
+**The developer of SeekVision does not collect any data.** The developer receives nothing about you: no name, no email address, no identifier, no usage statistics, no location. There is no account, no sign-in, no advertising, no analytics and no tracking.
 
-The game saves your progress on your device. The hints you own are also kept in your own iCloud, so they follow your Apple Account to your other devices. Purchases are made with Apple through the App Store. The developer cannot see any of this.
+The game saves your progress on your device. The hints you own are also kept in your own iCloud, so they follow your Apple Account to your other devices. Purchases are made with Apple through the App Store. If you are signed in to Game Center, your leaderboard scores go to Apple's Game Center (section 5). The developer cannot see any of this.
 
 ---
 
@@ -60,9 +60,11 @@ Payment happens entirely with **Apple**, in the App Store's own purchase sheet. 
 
 ---
 
-## 5. Network Activity
+## 5. Game Center Leaderboards and Network Activity
 
-The game itself plays offline. SeekVision has no servers and no network code of its own. The only connections are made by Apple's own system services: the App Store (prices, purchases, Restore Purchases) and iCloud key-value storage (section 3).
+SeekVision has Game Center leaderboards: "All Homes" and one for each home (Sunny House to Castle). When you are signed in to Game Center, the App sends your scores (10, 7 or 5 points per finished level, by stars; your total, and each home's total) to Apple's Game Center, which shows them with your Game Center nickname to other players and your friends. Game Center is Apple's service and is covered by Apple's privacy policy. We do not receive your Game Center identity or your scores. You can sign out of Game Center, or hide your profile, in your device's Settings.
+
+The game itself plays offline. SeekVision has no servers and no network code of its own. The only connections are made by Apple's own system services: the App Store (prices, purchases, Restore Purchases), iCloud key-value storage (section 3) and Game Center (leaderboards).
 
 ---
 
@@ -71,9 +73,9 @@ The game itself plays offline. SeekVision has no servers and no network code of 
 - It does not collect your name, email address or any other personal information.
 - It contains no advertising, analytics, crash-reporting or tracking code, and it does not track you across apps or websites.
 - It does not use your location, contacts, photos, camera or microphone. On Apple Vision Pro the room is drawn in your space by visionOS; the app does not receive camera images.
-- It does not share or sell any data, because it has none.
+- It does not sell any data. It shares nothing with third parties; your leaderboard scores go to Apple's Game Center only while you are signed in to it.
 
-The app ships with a privacy manifest (`PrivacyInfo.xcprivacy`) that declares no tracking, no tracking domains and no collected data types. Its App Store privacy label is "Data Not Collected".
+The app ships with a privacy manifest (`PrivacyInfo.xcprivacy`) that declares no tracking, no tracking domains and no collected data types. Its App Store privacy label is "Data Not Collected": the developer collects nothing, and Game Center scores are held by Apple.
 
 ---
 
@@ -89,6 +91,7 @@ Everything is in your hands, at any time:
 
 - **Data on your device:** deleting SeekVision deletes all of its data from that device.
 - **Your hints in iCloud:** on iPhone or iPad, Settings → [your name] → iCloud → Manage Account Storage (or Manage Storage) → SeekVision → Delete Data; on a Mac, System Settings → [your name] → iCloud → Manage. After that, deleting the app on every device removes the hint balance for good.
+- **Your leaderboard scores:** through Apple (Settings › Game Center), or by signing out of Game Center.
 - **Purchases:** your purchase history is part of your Apple Account, kept by Apple ([Apple's Privacy Policy](https://www.apple.com/legal/privacy/)). Homes you bought can always be restored with Restore Purchases.
 
 The developer holds no data about you, so there is nothing to delete on our side. If you email us (section 9), we keep your email only while we answer it, and delete it on request.
@@ -103,7 +106,7 @@ If you write to us for support, we receive your email address, your message and 
 
 ## 10. Children
 
-SeekVision is a general-audience game, not made for children in particular. It collects no data from anyone, whatever their age.
+SeekVision is a general-audience game, not made for children in particular. The developer collects no data from anyone, whatever their age.
 
 ---
 
