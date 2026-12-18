@@ -1,6 +1,6 @@
 # SeekVision Support — Android phones, tablets and Android XR
 
-SeekVision is a hidden-object game for Android phones and tablets (Android 12L or later, 64-bit) and for Android XR headsets (such as Samsung Galaxy XR), published by Meshy on Google Play. It is the same game on both: the same homes, levels and purchases.
+SeekVision is a hidden-object game for Android phones and tablets (Android 10 or later, 64-bit) and for Android XR headsets (such as Samsung Galaxy XR), published by Meshy on Google Play. It is the same game on both: the same homes, levels and purchases.
 Contact: **davinci.dalhi@gmail.com** — we answer within 48 hours.
 
 ## Playing
