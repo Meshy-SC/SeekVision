@@ -2,7 +2,7 @@
 
 - **App:** SeekVision (on the Meta Horizon Store)
 - **Publisher:** Meshy (Ahmed Dalhi)
-- **Last updated:** December 18, 2026
+- **Last updated:** December 22, 2026
 - **Owner of this policy:** Meshy, the developer and publisher of SeekVision on the Meta Horizon Store. Meshy publishes this policy on its own GitHub organization ([github.com/Meshy-SC](https://github.com/Meshy-SC)), together with the support page for the app.
 
 ---
@@ -40,7 +40,7 @@ This policy covers SeekVision on Meta Quest headsets running Meta Horizon OS (Me
 - **What it is:** the number Meta uses to identify your Meta account inside SeekVision. It is not your username. Meta gives each app a different number for the same person, so this one cannot identify you in other apps.
 - **How it is processed:** SeekVision processes your user ID through the Meta Horizon Platform SDK every time it asks Meta for the prices of its add-ons, opens Meta's checkout or checks your purchases. Meta uses it to find and record your purchases for your Meta account.
 - **Leaderboards:** SeekVision also processes your user ID when it sends your scores: Meta records them under your user ID. When you open a leaderboard, the app compares your user ID with the IDs on the board to highlight your own row.
-- **What it is used for:** only for in-app purchases, the leaderboards (section 2.4) and the ownership check (section 2.3). It is not used for advertising, profiling or anything else, and it is not shown in the app.
+- **What it is used for:** only for in-app purchases (section 2.2) and the leaderboards (section 2.4). It is not used for advertising, profiling or anything else, and it is not shown in the app.
 
 ### 2.2 Your SeekVision purchases (Meta "In-app purchases and/or downloadable content" feature)
 
