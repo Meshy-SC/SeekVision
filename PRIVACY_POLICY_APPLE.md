@@ -2,7 +2,7 @@
 
 - **App:** SeekVision (on the App Store)
 - **Publisher:** Meshy (Ahmed Dalhi)
-- **Last updated:** December 18, 2026
+- **Last updated:** December 24, 2026
 
 ---
 
@@ -35,6 +35,8 @@ To keep your game going, the app stores the following in its private storage on 
 
 If you back up your device with iCloud Backup or to a computer, Apple includes this data in that backup, under [Apple's Privacy Policy](https://www.apple.com/legal/privacy/).
 
+**Review prompt.** After several levels won in a row, the App may ask Apple to show its own review prompt. What you enter there goes to Apple and is shown publicly there, under its rules; the App never sees it. To choose the moment, the App keeps on your device only: the number of levels you have won in a row and the level you are playing, on how many days you have played and the last of them, and which version last asked for a review and when.
+
 ---
 
 ## 3. Your Hints in iCloud
@@ -64,7 +66,7 @@ Payment happens entirely with **Apple**, in the App Store's own purchase sheet. 
 
 SeekVision has Game Center leaderboards: "All Homes" and one for each home (Sunny House to Castle). When you are signed in to Game Center, the App sends your scores (10, 7 or 5 points per finished level, by stars; your total, and each home's total) to Apple's Game Center, which shows them with your Game Center nickname to other players and your friends. Game Center is Apple's service and is covered by Apple's privacy policy. We do not receive your Game Center identity or your scores. You can sign out of Game Center, or hide your profile, in your device's Settings.
 
-The game itself plays offline. SeekVision has no servers and no network code of its own. The only connections are made by Apple's own system services: the App Store (prices, purchases, Restore Purchases), iCloud key-value storage (section 3) and Game Center (leaderboards).
+The game itself plays offline. SeekVision has no servers and no network code of its own. The only connections are made by Apple's own system services: the App Store (prices, purchases, Restore Purchases, the review prompt and, on iPhone and iPad, the age range described in section 10), iCloud key-value storage (section 3) and Game Center (leaderboards).
 
 ---
 
@@ -107,6 +109,16 @@ If you write to us for support, we receive your email address, your message and 
 ## 10. Children
 
 SeekVision is a general-audience game, not made for children in particular. The developer collects no data from anyone, whatever their age.
+
+### Your Age Range (iPhone and iPad)
+
+Some places have a law that makes app stores tell apps a user's age range (California, from January 1, 2027). When it starts on iPhone or iPad, the App asks iOS whether such a law applies to you. Where none does, the App asks nothing more.
+
+- **What the App receives:** where a law applies, the App asks for your age range through Apple's Declared Age Range service. Depending on your Apple Account, iOS may first ask you, or a parent in your Family Sharing group, whether to share it. The App receives a range (such as under 13, 13 to 15, 16 to 17, or 18 and over), never your date of birth or your exact age.
+- **How it is used:** for a player under 13, the leaderboards are off and the App never asks for a review. For everyone else, and when no range is shared, nothing changes.
+- **How long it is kept:** only in the App's memory, until it closes. It is never saved, never sent to us or to anyone else, and never used for advertising or statistics.
+
+Apple handles your age information under [Apple's Privacy Policy](https://www.apple.com/legal/privacy/).
 
 ---
 
